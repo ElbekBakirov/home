@@ -1,0 +1,7 @@
+{
+    "buildCommand": "npm run build",
+    "outputDirectory": "kube/dist",
+    "installCommand": "cd kube && npm install",
+    "framework": "vite",
+    "rootDirectory": "kube"
+}
